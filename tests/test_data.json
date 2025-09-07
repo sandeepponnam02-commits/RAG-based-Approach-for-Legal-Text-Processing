@@ -1,0 +1,54 @@
+{
+  "questions": [
+    "What are the essential elements of a valid contract?",
+    "What constitutes breach of contract?", 
+    "What are the remedies available for breach of contract?",
+    "What are the elements required to prove negligence?",
+    "What is the difference between felony and misdemeanor?",
+    "What rights do employees have under employment law?",
+    "What are the landlord's obligations in a lease agreement?",
+    "What is the statute of limitations for contract disputes?",
+    "What constitutes wrongful termination?",
+    "What are the requirements for a valid will?"
+  ],
+  "answers": [
+    "The essential elements of a valid contract are: (1) Offer - one party must make a clear proposal, (2) Acceptance - the other party must accept the offer exactly as proposed, (3) Consideration - each party must provide something of value, (4) Capacity - all parties must have legal ability to contract, and (5) Legality - the contract's purpose must be legal.",
+    "Breach of contract occurs when one party fails to perform any duty specified in the contract. This can include failure to perform on time, failure to perform according to specifications, or complete non-performance of contractual obligations.",
+    "Remedies for breach of contract include: (1) Monetary damages - compensation for losses caused by the breach, (2) Specific performance - court order requiring the breaching party to fulfill their obligations, (3) Cancellation and restitution - contract termination with return of any benefits conferred, and (4) Reformation - court modification of contract terms.",
+    "To prove negligence, a plaintiff must establish four elements: (1) Duty - defendant owed a legal duty to the plaintiff, (2) Breach - defendant breached that duty by acting or failing to act, (3) Causation - defendant's actions caused plaintiff's injury, and (4) Damages - plaintiff suffered actual harm or damages.",
+    "A felony is a serious crime typically punishable by imprisonment for more than one year, while a misdemeanor is a less serious crime usually punishable by imprisonment for up to one year or fines. Felonies include crimes like murder, robbery, and drug trafficking, while misdemeanors include petty theft, simple assault, and traffic violations.",
+    "Employees have various rights including: protection from discrimination based on protected characteristics, right to safe working conditions under OSHA, right to fair wages and overtime pay under FLSA, right to organize and bargain collectively, protection from harassment, and in some cases, protection from wrongful termination.",
+    "Landlord obligations typically include: maintaining structural elements and common areas, ensuring premises are habitable, making necessary repairs for safety and habitability, providing essential services like heat and water, complying with building codes and housing regulations, and respecting tenant privacy rights.",
+    "The statute of limitations for contract disputes varies by jurisdiction and contract type, but typically ranges from 3-6 years for written contracts and 2-3 years for oral contracts. The time period generally begins when the breach occurs or when the plaintiff discovers or should have discovered the breach.",
+    "Wrongful termination occurs when an employee is fired in violation of law, such as: termination based on discrimination against protected characteristics, retaliation for whistleblowing or filing complaints, violation of employment contract terms, or termination that violates public policy (like refusing to commit illegal acts).",
+    "A valid will typically requires: (1) the testator must be of sound mind and legal age, (2) the will must be in writing (with limited exceptions), (3) the testator must sign the will or direct another to sign in their presence, (4) the will must be witnessed by at least two competent witnesses who sign in the testator's presence, and (5) the testator must have intent to create a will."
+  ],
+  "documents": [
+    "This comprehensive guide covers contract law fundamentals including formation, performance, breach, and remedies. A contract requires mutual assent through offer and acceptance, consideration from both parties, legal capacity of the parties, and a lawful purpose. When parties fail to perform their contractual obligations, various remedies are available including damages, specific performance, and contract cancellation.",
+    "Employment law governs workplace relationships and protects both employer and employee rights. Key areas include hiring practices, wage and hour requirements, workplace safety, anti-discrimination protections, and termination procedures. Employees have rights to fair treatment, safe working conditions, and protection from illegal discrimination and retaliation.",
+    "Real property law encompasses ownership rights, transfers, and landlord-tenant relationships. Property owners have rights to possess, use, exclude others, and transfer their property. Landlord-tenant law creates mutual obligations: landlords must maintain habitable premises while tenants must pay rent and avoid damaging the property."
+  ],
+  "summaries": [
+    "Contract law requires offer, acceptance, consideration, capacity, and legality for valid formation. Breach occurs when parties fail to perform obligations, with remedies including damages, specific performance, and cancellation.",
+    "Employment law protects workers through anti-discrimination provisions, wage requirements, safety standards, and wrongful termination protections while balancing employer operational needs.",
+    "Property law grants owners possession, use, exclusion, and transfer rights, while landlord-tenant law creates mutual obligations for habitability and rent payment."
+  ],
+  "evaluation_criteria": {
+    "accuracy": "How factually correct is the response?",
+    "completeness": "Does the response address all aspects of the question?",
+    "clarity": "Is the response clear and easy to understand?", 
+    "legal_soundness": "Is the legal reasoning appropriate and well-founded?",
+    "relevance": "How relevant is the response to the specific question asked?",
+    "citation_quality": "Are sources properly identified and referenced?",
+    "comprehensiveness": "Does the summary capture the main points of the original?"
+  },
+  "test_metrics": {
+    "target_rouge1": 0.6,
+    "target_rouge2": 0.4,
+    "target_rougeL": 0.5,
+    "target_bleu": 0.3,
+    "target_bertscore": 0.8,
+    "target_accuracy": 0.85,
+    "target_response_time": 5.0
+  }
+}
